@@ -1,0 +1,5 @@
+experiment,mode,trial,bursts,per_burst,tasks,completed,failed,makespan_s,throughput_per_s,latency_mean_s,latency_p50_s,latency_p95_s,queue_wait_mean_s,queue_wait_p95_s,execution_mean_s,attempts_total,distinct_workers,peak_workers,worker_seconds,scale_actions
+D2,fixed,1,1,160,160,160,0,55.0358,2.9072,28.3013,28.5851,52.9721,26.2771,50.9489,2.0113,160,3,3,153,0
+D2,auto,1,1,160,160,160,0,32.613,4.906,19.2482,20.4116,31.1709,17.2283,29.1552,2.0101,160,7,7,155,4
+D2,fixed,2,1,160,160,160,0,54.968,2.9108,28.2409,28.6229,52.9035,26.2212,50.8873,2.0098,160,3,3,150,0
+D2,auto,2,1,160,160,160,0,33.569,4.7663,19.9051,20.8004,32.644,17.8855,30.6306,2.0096,160,7,7,155,4
