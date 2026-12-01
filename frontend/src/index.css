@@ -1,0 +1,37 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html { color-scheme: dark; }
+  body {
+    @apply bg-navy-900 text-ink font-sans antialiased;
+    background-image:
+      radial-gradient(1200px 600px at 85% -10%, rgba(79, 216, 214, 0.07), transparent 60%),
+      linear-gradient(rgba(79, 216, 214, 0.025) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(79, 216, 214, 0.025) 1px, transparent 1px);
+    background-size: auto, 32px 32px, 32px 32px;
+    background-attachment: fixed;
+  }
+  ::selection { background: rgba(79, 216, 214, 0.35); }
+  * { scrollbar-width: thin; scrollbar-color: #22405f transparent; }
+}
+
+@layer components {
+  .panel { @apply rounded-xl border border-navy-700 bg-navy-850/90 shadow-panel; }
+  .label { @apply text-[11px] font-semibold uppercase tracking-[0.14em] text-cyan; }
+  .input {
+    @apply w-full rounded-lg border border-navy-600 bg-navy-900 px-3 py-2 text-sm text-ink
+           placeholder:text-ink-faint focus:border-cyan focus:outline-none focus:ring-1 focus:ring-cyan/40;
+  }
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg px-3 py-2 text-sm font-medium transition
+           disabled:cursor-not-allowed disabled:opacity-40;
+  }
+  .btn-primary { @apply btn bg-cyan text-navy-950 hover:bg-cyan/90; }
+  .btn-ghost { @apply btn border border-navy-600 bg-navy-800 text-ink hover:border-cyan/60 hover:text-cyan; }
+  .btn-danger { @apply btn border border-bad/40 bg-bad-dim text-bad hover:bg-bad/20; }
+  .btn-warn { @apply btn border border-warn/40 bg-warn-dim text-warn hover:bg-warn/20; }
+  .table-head { @apply text-left text-[11px] font-semibold uppercase tracking-wider text-ink-faint; }
+  .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+}
