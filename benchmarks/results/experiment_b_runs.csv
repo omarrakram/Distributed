@@ -1,0 +1,4 @@
+experiment,trial,killed_worker,tasks,affected_tasks,recovered_tasks,retries,completed,failed,detection_delay_s,reassignment_delay_s,completion_after_kill_s,makespan_s
+B,1,worker-d8003c,9,1,1,1,9,0,9.923,14.633,20.642,23.0476
+B,2,worker-0a1e4a,9,1,1,1,9,0,9.646,14.369,20.377,22.7252
+B,3,worker-249512,9,1,1,1,9,0,9.284,13.905,19.912,22.3783
